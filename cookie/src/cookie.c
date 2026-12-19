@@ -10,8 +10,7 @@
  * itens errados (latas, garrafas, lixo) nao devem cair na
  * tigela. Nenhum codigo, grafico ou som do original foi
  * copiado; desenhos e sons sao originais. Sem ROM baixada.
- * Credito: Preparado pelo Dr. Marcelo Coelho Silva, advogado
- * OAB-ES 28266.
+ * Credito: Preparado por Marcelo Coelho Silva.
  *
  * Sequencia 01 do conjunto ZX Spectrum -> MC-1000 (pedido de
  * Marcelo em 2026-12-18). Motor reaproveitado do Missile

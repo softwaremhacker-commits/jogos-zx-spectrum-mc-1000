@@ -10,7 +10,7 @@
  * variados por fase, com tiro laser horizontal. Nenhum codigo,
  * desenho ou som do original foi copiado; sprites, cenario e sons
  * sao proprios, feitos para o hardware do MC-1000.
- * Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.
+ * Preparado por Marcelo Coelho Silva.
  *
  * Sequencia 01 do conjunto ZX Spectrum -> MC-1000 (pedido de
  * Marcelo em 2026-12-18). Motor reaproveitado do Missile Command /

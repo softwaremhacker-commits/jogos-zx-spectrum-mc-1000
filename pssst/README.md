@@ -6,7 +6,7 @@ C (z88dk, alvo `+mc1000`). Código, desenhos e sons são
 originais — nenhuma ROM, código ou arte do original foi
 copiado ou baixado.
 
-**Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266**
+**Preparado por Marcelo Coelho Silva**
 
 Sequência 01 do conjunto **ZX Spectrum → MC-1000** (pedido de
 2026-12-18). Entrega local, ainda não publicada. Alvo:

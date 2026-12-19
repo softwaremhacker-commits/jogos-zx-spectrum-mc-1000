@@ -9,7 +9,7 @@
  * rivais que perseguem e batem. Nenhum codigo, grafico, mapa ou
  * som do original foi copiado; desenhos, mapa e sons sao
  * originais, feitos para o hardware do MC-1000.
- * Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.
+ * Preparado por Marcelo Coelho Silva.
  *
  * DUAS VERSOES DE VIDEO, da mesma fonte:
  *  - RG6/HGR (padrao): 256x192, 2 cores, porta 0x80=0x9E, como
@@ -571,7 +571,7 @@ vs_ret:
 #endasm
 
 /* ---------------- fonte 3x5 original ---------------- */
-/* ordem: espaco, 0-9, A-Z, + - . ! : / ; 3 bits por linha */
+/* ordem: espaco, 0-9, A-Z, + -. ! : / ; 3 bits por linha */
 static const unsigned int font_packed[44] = {
     0x0000,0x7B6F,0x2C97,0x73E7,0x72CF,0x5BC9,0x79CF,0x79EF,
     0x7292,0x7BEF,0x7BCF,0x2BED,0x6BAE,0x3923,0x6B6E,0x79A7,

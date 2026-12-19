@@ -40,8 +40,7 @@
  *    amarelo (o azul puro sumiria no fundo), sempre com o mesmo
  *    simbolo da versao RG6 como reforco.
  * Alvo: MC-1000 de fabrica, 16 KB, sem PL48.
- * Credito: Preparado pelo Dr. Marcelo Coelho Silva,
- * advogado OAB-ES 28266.
+ * Credito: Preparado por Marcelo Coelho Silva.
  */
 
 #include <stdint.h>
@@ -1132,7 +1131,7 @@ static void frame_wait(void)
 
 /* ---------------- estado do jogo ----------------
  * Pragas em vetores paralelos (SoA): o smoke test le/poe
- * posicoes pelos simbolos do .map. */
+ * posicoes pelos simbolos do.map. */
 int pest_active[MAX_PEST];
 int pest_x[MAX_PEST], pest_y[MAX_PEST];
 int pest_type[MAX_PEST];

@@ -6,7 +6,7 @@ Conversão homebrew do clássico **Cookie** (Ultimate, ZX Spectrum
 originais — nenhum código, gráfico ou ROM do original foi
 copiado ou baixado.
 
-**Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266**
+**Preparado por Marcelo Coelho Silva**
 
 Sequência 01 do conjunto **ZX Spectrum → MC-1000** (pedido de
 Marcelo em 2026-12-18). Entrega local, sem publicação.

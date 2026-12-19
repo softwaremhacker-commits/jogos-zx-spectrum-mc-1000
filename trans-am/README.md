@@ -1,6 +1,6 @@
 # TRANS AM — MC-1000
 
-Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266
+Preparado por Marcelo Coelho Silva
 
 Conversão homebrew, escrita do zero, do clássico de corrida vista de
 cima **Trans Am** (Ultimate, ZX Spectrum, 1983) para o **CCE MC-1000**

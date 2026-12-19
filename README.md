@@ -4,7 +4,7 @@ Jogos do **ZX Spectrum** recriados do zero para o **CCE MC-1000**.
 Código, desenhos e sons são originais, inspirados na mecânica dos
 jogos originais — nenhum código ou gráfico das fitas foi copiado.
 
-**Preparado pelo Dr. Marcelo Coelho Silva, advogado OAB-ES 28266.**
+**Preparado por Marcelo Coelho Silva.**
 
 Critério do conjunto: clássicos de 16 KB do Spectrum, que cabem no
 MC-1000 de fábrica (16 KB, sem PL48), convertidos em sequências de
