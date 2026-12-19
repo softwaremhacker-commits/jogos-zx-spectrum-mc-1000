@@ -1780,7 +1780,7 @@ static void draw_title(void)
     draw_astronaut();
     draw_text_c(82, "MONTE O FOGUETE E ABASTECA", COL_TEXT, 1);
     draw_text_c(90, "O/P LADOS - Q EMPURRA - M ATIRA", COL_TEXT, 1);
-    draw_text_c(182, "DR MARCELO COELHO SILVA", COL_ACC, 1);
+    draw_text_c(182, "MARCELO COELHO SILVA", COL_ACC, 1);
 }
 
 
