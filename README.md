@@ -1,4 +1,4 @@
-# ZX Spectrum - MC 1000
+# Jogos ZX Spectrum - MC 1000
 
 Jogos do **ZX Spectrum** recriados do zero para o **CCE MC-1000**.
 Código, desenhos e sons são originais, inspirados na mecânica dos
